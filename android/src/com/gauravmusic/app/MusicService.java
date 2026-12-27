@@ -47,7 +47,7 @@ public class MusicService extends Service {
     private Runnable pollTask;
     private volatile boolean polling = false;
 
-    private String curTitle = "Gourav Music";
+    private String curTitle = "ZYVORA";
     private String curArtist = "Playing in background";
     private String curArtUrl = "";
     private Bitmap curArtBitmap = null;
@@ -65,7 +65,7 @@ public class MusicService extends Service {
 
     private void initMediaSession() {
         try {
-            mediaSession = new MediaSession(this, "GouravMusicSession");
+            mediaSession = new MediaSession(this, "ZYVORASession");
             mediaSession.setCallback(new MediaSession.Callback() {
                 @Override
                 public void onPlay() {
@@ -134,7 +134,7 @@ public class MusicService extends Service {
 
             NotificationChannel mediaCh = new NotificationChannel(
                     CHANNEL_ID,
-                    "Gourav Music Playback",
+                    "ZYVORA Playback",
                     NotificationManager.IMPORTANCE_LOW
             );
             mediaCh.setDescription("Media player controls in notification shade & lock screen");
@@ -144,10 +144,10 @@ public class MusicService extends Service {
 
             NotificationChannel alertCh = new NotificationChannel(
                     ALERT_CHANNEL_ID,
-                    "Gourav Music Announcements",
+                    "ZYVORA Announcements",
                     NotificationManager.IMPORTANCE_HIGH
             );
-            alertCh.setDescription("Notifications sent by Gourav Music Admin");
+            alertCh.setDescription("Notifications sent by ZYVORA Admin");
             alertCh.setShowBadge(true);
             alertCh.enableVibration(true);
             alertCh.setLockscreenVisibility(Notification.VISIBILITY_PUBLIC);
@@ -162,7 +162,7 @@ public class MusicService extends Service {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 NotificationChannel ch = nm.getNotificationChannel(ALERT_CHANNEL_ID);
                 if (ch == null) {
-                    ch = new NotificationChannel(ALERT_CHANNEL_ID, "Gourav Music Announcements", NotificationManager.IMPORTANCE_HIGH);
+                    ch = new NotificationChannel(ALERT_CHANNEL_ID, "ZYVORA Announcements", NotificationManager.IMPORTANCE_HIGH);
                     ch.enableVibration(true);
                     ch.setShowBadge(true);
                     ch.setLockscreenVisibility(Notification.VISIBILITY_PUBLIC);
@@ -184,7 +184,7 @@ public class MusicService extends Service {
                     : new Notification.Builder(ctx);
             b.setSmallIcon(R.drawable.ic_stat_music)
                     .setLargeIcon(largeIcon)
-                    .setContentTitle(title == null || title.isEmpty() ? "Gourav Music" : title)
+                    .setContentTitle(title == null || title.isEmpty() ? "ZYVORA" : title)
                     .setContentText(message == null ? "" : message)
                     .setStyle(new Notification.BigTextStyle().bigText(message == null ? "" : message))
                     .setContentIntent(pi)
@@ -244,7 +244,7 @@ public class MusicService extends Service {
         try {
             PowerManager pm = (PowerManager) getSystemService(Context.POWER_SERVICE);
             if (pm != null && wakeLock == null) {
-                wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "GouravMusic::AudioWakeLock");
+                wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "ZYVORA::AudioWakeLock");
                 wakeLock.setReferenceCounted(false);
                 wakeLock.acquire();
             }
@@ -253,7 +253,7 @@ public class MusicService extends Service {
                 int mode = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q
                         ? WifiManager.WIFI_MODE_FULL_LOW_LATENCY
                         : WifiManager.WIFI_MODE_FULL_HIGH_PERF;
-                wifiLock = wm.createWifiLock(mode, "GouravMusic::AudioWifiLock");
+                wifiLock = wm.createWifiLock(mode, "ZYVORA::AudioWifiLock");
                 wifiLock.setReferenceCounted(false);
                 wifiLock.acquire();
             }
@@ -339,7 +339,7 @@ public class MusicService extends Service {
 
         builder.setSmallIcon(R.drawable.ic_stat_music)
                 .setLargeIcon(largeIcon)
-                .setContentTitle(curTitle == null || curTitle.isEmpty() ? "Gourav Music" : curTitle)
+                .setContentTitle(curTitle == null || curTitle.isEmpty() ? "ZYVORA" : curTitle)
                 .setContentText(curArtist == null || curArtist.isEmpty() ? "Playing in background" : curArtist)
                 .setContentIntent(contentPi)
                 .setOngoing(curPlaying)

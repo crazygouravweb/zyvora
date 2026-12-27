@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest a new feature for Gourav Music
+description: Suggest a new feature for ZYVORA
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
@@ -7,7 +7,7 @@ body:
     id: summary
     attributes:
       label: Feature Idea
-      description: Describe the feature you'd like to see in Gourav Music (Android or Web).
+      description: Describe the feature you'd like to see in ZYVORA (Android or Web).
     validations:
       required: true
   - type: textarea

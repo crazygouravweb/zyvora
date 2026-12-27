@@ -52,8 +52,8 @@ import java.util.UUID;
 
 public class MainActivity extends Activity {
 
-    private static final String APP_URL = "https://gourav-music.crazygouravdata.workers.dev/?app=1";
-    private static final String APP_HOST = "gourav-music.crazygouravdata.workers.dev";
+    private static final String APP_URL = "https://zyvora.crazygouravdata.workers.dev/?app=1";
+    private static final String APP_HOST = "zyvora.crazygouravdata.workers.dev";
     private static final int FILE_CHOOSER_REQUEST = 1001;
     private static final int NOTIF_PERM_REQUEST = 2001;
     private static final int AUDIO_PERM_REQUEST = 3001;
@@ -101,9 +101,9 @@ public class MainActivity extends Activity {
         try {
             Bitmap taskIcon = BitmapFactory.decodeResource(getResources(), R.mipmap.ic_launcher);
             if (Build.VERSION.SDK_INT >= 28) {
-                setTaskDescription(new ActivityManager.TaskDescription("Gourav Music", R.mipmap.ic_launcher, Color.parseColor("#060505")));
+                setTaskDescription(new ActivityManager.TaskDescription("ZYVORA", R.mipmap.ic_launcher, Color.parseColor("#060505")));
             } else if (Build.VERSION.SDK_INT >= 21) {
-                setTaskDescription(new ActivityManager.TaskDescription("Gourav Music", taskIcon, Color.parseColor("#060505")));
+                setTaskDescription(new ActivityManager.TaskDescription("ZYVORA", taskIcon, Color.parseColor("#060505")));
             }
         } catch (Exception ignored) {
         }
@@ -187,7 +187,7 @@ public class MainActivity extends Activity {
         logo.animate().alpha(1f).scaleX(1f).scaleY(1f).setDuration(520).setInterpolator(new DecelerateInterpolator()).start();
 
         TextView title = new TextView(this);
-        title.setText("Gourav Music");
+        title.setText("ZYVORA");
         title.setTextColor(Color.parseColor("#F7ECCE"));
         title.setTextSize(28f);
         title.setTypeface(Typeface.DEFAULT_BOLD);
@@ -246,7 +246,7 @@ public class MainActivity extends Activity {
         String ua = settings.getUserAgentString();
         if (ua != null) {
             ua = ua.replace("; wv", "").replace("Version/4.0 ", "");
-            settings.setUserAgentString(ua + " GouravMusicApp/12.0");
+            settings.setUserAgentString(ua + " ZYVORAApp/13.0");
         }
 
         CookieManager cookies = CookieManager.getInstance();
@@ -265,13 +265,13 @@ public class MainActivity extends Activity {
 
                 // Block Admin Panel / API console routes inside the native app
                 String path = uri.getPath() == null ? "" : uri.getPath().toLowerCase();
-                if (host.equals(APP_HOST) && (path.startsWith("/admin") || path.startsWith("/api-console"))) {
+                if ((host.equals(APP_HOST) || host.equals("gourav-music.crazygouravdata.workers.dev")) && (path.startsWith("/admin") || path.startsWith("/api-console"))) {
                     view.loadUrl(APP_URL);
                     return true;
                 }
 
                 // Keep website & YouTube player embeds inside app
-                if (host.equals(APP_HOST)
+                if ((host.equals(APP_HOST) || host.equals("gourav-music.crazygouravdata.workers.dev"))
                         || host.endsWith(".youtube.com")
                         || host.endsWith(".youtube-nocookie.com")
                         || host.endsWith(".googlevideo.com")
@@ -838,7 +838,7 @@ public class MainActivity extends Activity {
                 try {
                     Intent send = new Intent(Intent.ACTION_SEND);
                     send.setType("text/plain");
-                    send.putExtra(Intent.EXTRA_SUBJECT, title == null ? "Gourav Music" : title);
+                    send.putExtra(Intent.EXTRA_SUBJECT, title == null ? "ZYVORA" : title);
                     send.putExtra(Intent.EXTRA_TEXT, text);
                     startActivity(Intent.createChooser(send, "Share Song"));
                 } catch (Exception ignored) {

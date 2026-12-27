@@ -1,12 +1,17 @@
 # Changelog
 
+## [13.0.0] — 2026-12-27
+- **Full Rebrand to ZYVORA** across Web, PWA, Android APK (`ZYVORA.apk`), Cloudflare Workers (`zyvora.crazygouravdata.workers.dev`), GitHub (`crazygouravweb/zyvora`), and GitHub Pages.
+- **Dedicated iPhone / iPad Liquid Glass UI (`v14.1`)** with `100dvh` Dynamic Island & Home Indicator safe-area layout, compact 2-row mobile header, side-by-side Hero card, crisp mini-player spacing, and improved iOS Control Center audio sync.
+- Same package ID & signing certificate — existing Android users upgrade cleanly with zero data loss.
+
 ## Web/App UI v13.0 (Latest Live)
 - Fixed **Spotify-style live search dropdown** stacking (`z-index: 98`, wide `430px` desktop panel, zero scrollbars) and click-to-play handling + quick `+` Add to Playlist & Recent Searches.
 - Fixed **Recognize Music** (eliminated Android WebView double-mic lock, added `Hinglish / IN`, `Hindi`, `English` language pills, quick lyric example chips, and parallel ranked matching across Deezer + YouTube + LRCLIB).
 - Added **Liquid Glass Accent Theme Switcher** (`Crimson`, `Violet`, `Ocean`, `Emerald`, `Amber`).
 - Added **A-B Loop Section Repeater**, **Focus & Ambience Sound Mixer** (synthesized Rain, Ocean, Fireplace, Deep Focus), **Share Lyric Story Card PNG**, **Mood Radio Stations**, and **Listener Achievement Badges**.
 
-## APK v12.0.0 & UI v12.0
+## APK v13.0.0 & UI v13.0
 - Redesigned entire app & website with **Liquid Glass Crimson Noir** theme (ambient orbs, frosted translucent cards, floating pill 5-tab mobile bottom nav).
 - Upgraded `MusicService` to real **`MediaSession` + `Notification.MediaStyle`** with Album Art, `Prev`, `Play/Pause`, `Next`, `Close`, and Bluetooth controls.
 - Added **`NotifJobService`** (`JobScheduler`) + **`BootReceiver`** for background Admin heads-up notifications even when the app is closed or after reboot.

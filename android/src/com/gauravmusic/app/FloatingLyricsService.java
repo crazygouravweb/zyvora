@@ -19,7 +19,7 @@ import android.widget.TextView;
 
 /**
  * True system-wide floating lyrics overlay (TYPE_APPLICATION_OVERLAY) that stays
- * visible over Home screen and other apps even when Gourav Music is minimized,
+ * visible over Home screen and other apps even when ZYVORA is minimized,
  * until the user explicitly taps the close (×) button.
  */
 public class FloatingLyricsService extends Service {
@@ -87,7 +87,7 @@ public class FloatingLyricsService extends Service {
         hdr.setGravity(Gravity.CENTER_VERTICAL);
 
         tvTitle = new TextView(this);
-        tvTitle.setText("Gourav Music");
+        tvTitle.setText("ZYVORA");
         tvTitle.setTextColor(Color.parseColor("#E51919"));
         tvTitle.setTextSize(12f);
         tvTitle.setTypeface(Typeface.DEFAULT_BOLD);

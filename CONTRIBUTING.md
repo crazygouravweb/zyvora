@@ -1,10 +1,10 @@
-# Contributing to Gourav Music
+# Contributing to ZYVORA
 
-Thank you for checking out **Gourav Music**! Contributions, bug reports, UI ideas, and pull requests are welcome.
+Thank you for checking out **ZYVORA**! Contributions, bug reports, UI ideas, and pull requests are welcome.
 
 ## How to Contribute
 
-1. **Fork** this repository (`crazygouravweb/gaurav-music-app`).
+1. **Fork** this repository (`crazygouravweb/zyvora`).
 2. **Create a branch** for your change:
    ```bash
    git checkout -b feat/my-improvement
@@ -15,9 +15,9 @@ Thank you for checking out **Gourav Music**! Contributions, bug reports, UI idea
 
 ## Reporting Bugs & Feature Requests
 
-- Use the [GitHub Issues](https://github.com/crazygouravweb/gaurav-music-app/issues) templates for bugs and feature ideas.
+- Use the [GitHub Issues](https://github.com/crazygouravweb/zyvora/issues) templates for bugs and feature ideas.
 - For quick community chat or urgent updates, contact the owner on Telegram: **[@zeviarosev](https://t.me/zeviarosev)**.
 
 ## Code of Conduct
 
-Be respectful, helpful, and constructive. Help keep Gourav Music welcoming for everyone.
+Be respectful, helpful, and constructive. Help keep ZYVORA welcoming for everyone.

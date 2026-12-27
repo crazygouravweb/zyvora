@@ -19,12 +19,12 @@ import java.net.URL;
 
 /**
  * Periodic background JobService that checks for new Admin notifications
- * even when the user has completely closed Gourav Music or rebooted the phone.
+ * even when the user has completely closed ZYVORA or rebooted the phone.
  */
 public class NotifJobService extends JobService {
 
     public static final int JOB_ID = 9421;
-    private static final String NOTIF_API = "https://gourav-music.crazygouravdata.workers.dev/api/notifications/latest?since=";
+    private static final String NOTIF_API = "https://zyvora.crazygouravdata.workers.dev/api/notifications/latest?since=";
 
     public static void schedule(Context ctx) {
         try {

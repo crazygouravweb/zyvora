@@ -5,17 +5,17 @@
   "redirects": [
     {
       "source": "/app",
-      "destination": "https://gourav-music.crazygouravdata.workers.dev",
+      "destination": "https://zyvora.crazygouravdata.workers.dev",
       "permanent": false
     },
     {
       "source": "/apk",
-      "destination": "https://gourav-music.crazygouravdata.workers.dev/download/GouravMusic.apk",
+      "destination": "https://zyvora.crazygouravdata.workers.dev/download/ZYVORA.apk",
       "permanent": false
     },
     {
       "source": "/download",
-      "destination": "https://gourav-music.crazygouravdata.workers.dev/download/GouravMusic.apk",
+      "destination": "https://zyvora.crazygouravdata.workers.dev/download/ZYVORA.apk",
       "permanent": false
     },
     {
@@ -26,10 +26,10 @@
   ],
   "headers": [
     {
-      "source": "/GouravMusic.apk",
+      "source": "/ZYVORA.apk",
       "headers": [
         { "key": "Content-Type", "value": "application/vnd.android.package-archive" },
-        { "key": "Content-Disposition", "value": "attachment; filename=\"GouravMusic.apk\"" },
+        { "key": "Content-Disposition", "value": "attachment; filename=\"ZYVORA.apk\"" },
         { "key": "Cache-Control", "value": "no-store" }
       ]
     },

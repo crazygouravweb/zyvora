@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="icons/gourav_brand_512.png" alt="Gourav Music Logo" width="132" style="border-radius: 28px;" />
+<img src="icons/gourav_brand_512.png" alt="ZYVORA Logo" width="132" style="border-radius: 28px;" />
 
-# Gourav Music
+# ZYVORA
 
 **Open-source Liquid Glass music & podcast streaming app for Android & Web — featuring real 8D spatial audio, an interactive Audio Lab & Signal Path, live synced lyrics, and seamless cross-device sync.**
 
-[![Live Page](https://img.shields.io/badge/Official%20Page-github.io-d90b0b?style=for-the-badge&logo=githubpages&logoColor=white)](https://crazygouravweb.github.io/gourav-music-app/)
-[![Latest APK](https://img.shields.io/badge/Android%20APK-v12.0.0-d90b0b?style=for-the-badge&logo=android&logoColor=white)](https://gourav-music.crazygouravdata.workers.dev/download/GouravMusic.apk)
-[![Live UI](https://img.shields.io/badge/Live%20UI-v13.0-f7ecce?style=for-the-badge&labelColor=18070a&color=d90b0b)](https://gourav-music.crazygouravdata.workers.dev)
+[![Live Page](https://img.shields.io/badge/Official%20Page-github.io-d90b0b?style=for-the-badge&logo=githubpages&logoColor=white)](https://crazygouravweb.github.io/zyvora/)
+[![Latest APK](https://img.shields.io/badge/Android%20APK-v13.0.0-d90b0b?style=for-the-badge&logo=android&logoColor=white)](https://zyvora.crazygouravdata.workers.dev/download/ZYVORA.apk)
+[![Live UI](https://img.shields.io/badge/Live%20UI-v13.0-f7ecce?style=for-the-badge&labelColor=18070a&color=d90b0b)](https://zyvora.crazygouravdata.workers.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10e58b?style=for-the-badge&labelColor=18070a)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B%20%7C%20Web%20%7C%20PWA-9b5cff?style=for-the-badge&labelColor=18070a)](https://gourav-music.crazygouravdata.workers.dev)
+[![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B%20%7C%20Web%20%7C%20PWA-9b5cff?style=for-the-badge&labelColor=18070a)](https://zyvora.crazygouravdata.workers.dev)
 [![Telegram](https://img.shields.io/badge/Owner%20Telegram-%40zeviarosev-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zeviarosev)
 
 <p align="center">
-  <a href="https://crazygouravweb.github.io/gourav-music-app/"><strong>✨ Official Landing Page</strong></a> ·
-  <a href="https://gourav-music.crazygouravdata.workers.dev"><strong>🌐 Open Live Web App</strong></a> ·
-  <a href="https://gourav-music.crazygouravdata.workers.dev/download/GouravMusic.apk"><strong>📲 Download APK v12.0.0</strong></a> ·
+  <a href="https://crazygouravweb.github.io/zyvora/"><strong>✨ Official Landing Page</strong></a> ·
+  <a href="https://zyvora.crazygouravdata.workers.dev"><strong>🌐 Open Live Web App</strong></a> ·
+  <a href="https://zyvora.crazygouravdata.workers.dev/download/ZYVORA.apk"><strong>📲 Download APK v13.0.0</strong></a> ·
   <a href="https://t.me/zeviarosev"><strong>💬 Contact Owner on Telegram</strong></a> ·
-  <a href="https://github.com/crazygouravweb/gourav-music-app/issues"><strong>🐞 Report Bug</strong></a> ·
+  <a href="https://github.com/crazygouravweb/zyvora/issues"><strong>🐞 Report Bug</strong></a> ·
   <a href="CONTRIBUTING.md"><strong>🤝 Contribute</strong></a>
 </p>
 
@@ -38,7 +38,7 @@
 | :---: | :---: |
 | ![Podcasts Hub](screenshots/podcasts_desktop.png) | ![Recognize Music](screenshots/recognize_music.png) |
 
-### Mobile App Experience (`GouravMusic.apk`)
+### Mobile App Experience (`ZYVORA.apk`)
 
 | Liquid Glass Home | Now Playing & Visualizer | Native Bottom Sheet Options |
 | :---: | :---: | :---: |
@@ -82,19 +82,19 @@
 
 | Property | Value |
 | :--- | :--- |
-| **File** | [`GouravMusic.apk`](GouravMusic.apk) |
-| **Version** | `v12.0.0` (`versionCode=12`) |
+| **File** | [`ZYVORA.apk`](ZYVORA.apk) |
+| **Version** | `v13.0.0` (`versionCode=12`) |
 | **Size** | `440 KB` (`449,239` bytes) |
-| **SHA-256** | `a45f332bd14c134f99c319f7c12607b8b5dc24684e13f139ff2f05945e6f003f` |
+| **SHA-256** | `a1c60adfd47f14d8a4b583a921b4912efc93f3cabc3bb67ea9c5d017460a2dc6` |
 | **Min Android** | Android 7.0 (API 24) · Target SDK 35 (Android 15) |
-| **Direct Download** | [Download GouravMusic.apk](https://gourav-music.crazygouravdata.workers.dev/download/GouravMusic.apk) |
+| **Direct Download** | [Download ZYVORA.apk](https://zyvora.crazygouravdata.workers.dev/download/ZYVORA.apk) |
 
 > **Upgrade Note:** Only the latest APK is stored in this repository. Installing a newer APK over an older build preserves your login, likes, history, and playlists automatically.
 
 ### Installation Steps
-1. Tap **[Download GouravMusic.apk](https://gourav-music.crazygouravdata.workers.dev/download/GouravMusic.apk)** or open the Download modal on the website.
+1. Tap **[Download ZYVORA.apk](https://zyvora.crazygouravdata.workers.dev/download/ZYVORA.apk)** or open the Download modal on the website.
 2. Open the downloaded file and allow **Install unknown apps** if prompted.
-3. Launch **Gourav Music** and grant Notification (and optional Microphone / Overlay) permissions for lock-screen controls, Recognize Music, and Floating Lyrics.
+3. Launch **ZYVORA** and grant Notification (and optional Microphone / Overlay) permissions for lock-screen controls, Recognize Music, and Floating Lyrics.
 
 ---
 
@@ -102,7 +102,7 @@
 
 ```mermaid
 flowchart LR
-    A["Android APK (v12.0.0)<br/>WebView + Native Services"] --> W["Cloudflare Workers<br/>API & Liquid Glass UI (v13.0)"]
+    A["Android APK (v13.0.0)<br/>WebView + Native Services"] --> W["Cloudflare Workers<br/>API & Liquid Glass UI (v13.0)"]
     B["Web / PWA / PC<br/>Chrome, Edge & Safari"] --> W
     W --> D1[("Cloudflare D1<br/>Users, Sync, Playlists, State")]
     W --> CAT["Music & Lyrics Sources<br/>YouTube, Deezer, LRCLIB, iTunes"]
@@ -115,8 +115,8 @@ flowchart LR
 ## 📁 Repository Structure
 
 ```text
-gaurav-music-app/
-├── GouravMusic.apk                 # Latest signed Android APK (v12.0.0)
+zyvora/
+├── ZYVORA.apk                 # Latest signed Android APK (v13.0.0)
 ├── android/                        # Open-source Android app source (no signing keys)
 │   ├── AndroidManifest.xml
 │   ├── res/                        # Flame launcher icons, splash & Crimson Noir theme
@@ -143,7 +143,7 @@ gaurav-music-app/
 
 ## 🤝 Open Source & Contributing
 
-**Gourav Music** is open source under the **[MIT License](LICENSE)**!
+**ZYVORA** is open source under the **[MIT License](LICENSE)**!
 - Found a bug? Open an issue using our [Bug Report template](.github/ISSUE_TEMPLATE/bug_report.yml).
 - Have an idea? Share it using the [Feature Request template](.github/ISSUE_TEMPLATE/feature_request.yml).
 - Want to improve the app? Check out [CONTRIBUTING.md](CONTRIBUTING.md) and submit a Pull Request.
@@ -155,11 +155,11 @@ gaurav-music-app/
 
 - **Owner:** Gourav (`@crazygouravweb`)
 - **Telegram:** [**@zeviarosev**](https://t.me/zeviarosev) *(updates, community, feedback & support)*
-- **Live Website:** [gourav-music.crazygouravdata.workers.dev](https://gourav-music.crazygouravdata.workers.dev)
-- **GitHub:** [github.com/crazygouravweb/gaurav-music-app](https://github.com/crazygouravweb/gaurav-music-app)
+- **Live Website:** [zyvora.crazygouravdata.workers.dev](https://zyvora.crazygouravdata.workers.dev)
+- **GitHub:** [github.com/crazygouravweb/zyvora](https://github.com/crazygouravweb/zyvora)
 
 <div align="center">
 
-If you enjoy **Gourav Music**, please consider giving this repository a ⭐ **Star**!
+If you enjoy **ZYVORA**, please consider giving this repository a ⭐ **Star**!
 
 </div>

@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a bug in Gourav Music (Android APK or Website)
+description: Report a bug in ZYVORA (Android APK or Website)
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -8,7 +8,7 @@ body:
     attributes:
       label: Platform
       options:
-        - Android APK (v12.0.0)
+        - Android APK (v13.0.0)
         - Website (Desktop Chrome / Edge)
         - Website (Mobile / PWA)
         - iPhone / Safari
