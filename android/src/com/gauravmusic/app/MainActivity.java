@@ -574,7 +574,7 @@ public class MainActivity extends Activity {
             String androidId = Settings.Secure.getString(getContentResolver(), Settings.Secure.ANDROID_ID);
             if (androidId != null && !androidId.trim().isEmpty()) {
                 MessageDigest md = MessageDigest.getInstance("SHA-256");
-                byte[] hash = md.digest((androidId.trim() + ":gouravmusic").getBytes(StandardCharsets.UTF_8));
+                byte[] hash = md.digest((androidId.trim() + ":ZYVORA").getBytes(StandardCharsets.UTF_8));
                 StringBuilder hex = new StringBuilder("and_");
                 for (int i = 0; i < 12 && i < hash.length; i++) {
                     String h = Integer.toHexString(0xff & hash[i]);
